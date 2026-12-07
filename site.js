@@ -1,6 +1,6 @@
 /* ========= YAHAN APNI DETAILS BADLEIN (sirf yehi file edit karni hai) ========= */
 const SITE = {
-  name: "Shehroz",            // brand ka pehla hissa
+  name: "Tresiqa",            // brand ka pehla hissa
   suffix: "Media",            // brand ka doosra hissa
   tagline: "PR, press releases and media features.",
   whatsapp: "920000000000",   // country code ke sath, bina + ke
