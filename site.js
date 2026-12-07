@@ -4,7 +4,7 @@ const SITE = {
   suffix: "Media",            // brand ka doosra hissa
   tagline: "PR, press releases and media features.",
   whatsapp: "920000000000",   // country code ke sath, bina + ke
-  email: "hello@yourdomain.com",
+  email: "tresiqshehroze@gmai.com",
   linkedin: "https://www.linkedin.com/",
   menu: [["Services","services.html"],["Industries","industries.html"],["Get Featured","get-featured.html"],["Process & FAQ","process.html"],["About","about.html"],["Blog","blog.html"],["Contact","contact.html"]]
 };
